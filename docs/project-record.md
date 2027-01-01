@@ -152,17 +152,17 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 ## 課題・問題
 
 - 出生プログラムの工程4がガードに拒否される: 出生の記録（docs/project-record.md）の単一ファイル書き込みは、生成物 docs/feature-map.md の鮮度照合（scripts/generate_feature_map.py --check）を不合格にする（ファイル追加で生成値が変わるため）。単一ファイルの contents 書き込みでは feature map の再生成を同梱できない。あわせて、新規リポジトリは記録着地の許可リスト（muse-workspace の data/flow-allowlist.json）に未収録のため、docs/feature-map.md を含む main への直接着地も許可されない。迂回はせず、土台は PR 経由で統合し、許可リストへの収録と出生プログラム／ガード側の是正はメイン側の課題とする。出生の検証（工程9）は未実施であり、出生完了とは宣言しない。
-- 公開化が未完: リポジトリは出生時点で private であり、2027-01-01 に正規経路（gh_api.py 経由の PATCH）で公開化を試みたが、ガードが拒否した（exit 3）。迂回はしていない。ユーザー決定（公開）は記録済みであり、公開化の実施方法はメインが判断する。公開化が済むまで、公開リポジトリである旨の記述は最終形の宣言として読むこと。
+- 公開化は完了: リポジトリは出生時点で private であり、2027-01-01 に正規経路（gh_api.py 経由の PATCH）で公開化を試みたがガードが拒否した（exit 3）。その後ユーザーが公開化し、2027-01-01 に API で visibility=public を実測確認した。
 - リポジトリ設定とラベルは実施済み（2027-01-01）: bot に admin 権限があったため、vulnerability-alerts と automated-security-fixes を有効化し（GET で確認）、spec とトリアージ5語のラベルを作成した。出生プログラムの工程5に相当するが、プログラム自体の再実行は工程4の停止により未実施。
 
 ## open_caveats
 
 - 出生プログラムは工程4で停止し、出生の検証は未実施。土台は PR #2 のマージで main へ統合済みだが、出生完了とは宣言しない。
-- 公開化は未完（現在 private）。公開化の実施はメインの判断事項。
+- 公開化は完了（visibility=public、2027-01-01 API 実測）。
 - TanStack Source のアカウントと公開リポジトリ17件は特定・閲覧可を確認済み。非公開リポジトリの有無のみ未確認（oq-001）。SkillMD の全件列挙は未実施。
 - GitHub 以外の置き場の全容は未確認（oq-002）。
 - Zenn・Qiita・Speaker Deck の件数は検索索引による参考値を含み、直接測定は未実施（oq-004、oq-005）。
-- 2026年分の X 遡行は2026-08分まで完了。2026-09分以降は未着手である。
+- 2026年分の X 遡行は2026-08分まで統合完了。2026-09分は一部取得済み（9/24〜9/30完了、9/23一部、9/1〜9/22未着手。部分結果は .scratch/integration-briefs/2026-09-partial.md）で統合は未完了であり、再開は2027-01-02 13:00 JST の Cron（kaito-x-sweep-resume-2026-09）による。
 - my-eve-first-agent は現在404。検索でも移転・改名先は見つからず理由は未確認である。
 - vsdd-claude-code と elysiajs-cli は現在404。vcsdd-claude-code も API 404 で、改名・削除・非公開化のいずれかは未確認である。
 - 2026年3月分・4月分の引用投稿の引用元URLは一部未取得である（台帳 link_note に明記）。
@@ -170,7 +170,7 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 
 ## 次のアクション
 
-- [ ] 公開化の実施方法をメインが判断し、公開化後に API で visibility を実測してこの記録へ反映する（開始点: 土台 PR のマージ時）
-- [ ] Cron の配線をメインが行う: 日次 X キャッチアップと毎月15日の月次確認（開始点: 土台 PR のマージ時）
-- [ ] X 遡行を2026-09分から継続する（開始点: 2026-08分の統合完了時。手順は docs/x-sweep-procedure.md、状態は .scratch/x-sweep-state.json）
+- [x] 公開化は完了し、API で visibility=public を実測してこの記録へ反映した（2027-01-01）
+- [x] Cron の配線は完了: 日次 X キャッチアップ（kaito-x-catchup、毎日10:20 JST）と毎月15日の月次確認（kaito-monthly-check、18:20 JST）が有効であり、射影ファイルの実在を確認した。月次確認の設計数値の出所不足（CR-567）は出所行の追加で解消済みである（2027-01-01確認）
+- [ ] X 遡行の2026-09分を再開して統合する（開始点: 2027-01-02 13:00 JST の Cron kaito-x-sweep-resume-2026-09。9/24〜9/30取得済み、残りは9/23残りと9/1〜9/22。手順は docs/x-sweep-procedure.md、状態は .scratch/x-sweep-state.json）
 - [ ] 深掘り: Zenn 記事・書籍の直接測定と精読、GitHub 全リポジトリの台帳化、Speaker Deck・connpass の棚卸し（開始点: 2026年1月分の遡行統合時、またはメインの指示時）
