@@ -102,7 +102,7 @@
   {
    "grade": 1,
    "id": "x-2137527232914669978",
-   "note": "使って5日くらい、予算が許せばGitHubを捨てたいレベルと述べる。本人のSource上のアカウント名・リポジトリ名・URLは投稿に無く、公開閲覧可否は未確認（oq-001）。",
+   "note": "使って5日くらい、予算が許せばGitHubを捨てたいレベルと述べる。本人のSourceアカウントは検索で特定済み（tanstack-source-sc30gsw）。",
    "title": "TanStack SourceをNo.1のGit Forgeと評価する投稿（2026-12-28）",
    "type": "本人のX投稿",
    "url": "https://x.com/cu30rry_/status/2137527232914669978",
@@ -178,6 +178,33 @@
    "title": "Grok 5 Beta早期アクセス告知の引用投稿（2027-01-01）",
    "type": "本人のX投稿",
    "url": "https://x.com/cu30rry_/status/2138806663217852421",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "tanstack-source-sc30gsw",
+   "note": "検索で特定し、2027-01-01 16:27 JSTにログインなし読み取り専用で確認。表示名Kaito、Japan、X @cu30rry_へのリンクあり、0 followers/following、公開スキルなし。プロフィールREADMEはTypeScript engineer、React/Next.js/TanStack Start/ElysiaJS/Hono/Convex/Tailwind。公開リポジトリ17件を列挙済み（docs/non-x-inventory.md）。非公開リポジトリの有無は画面では確認不可（oq-001）。",
+   "title": "sc30gsw TanStack Sourceプロフィール",
+   "type": "本人のTanStack Sourceアカウント",
+   "url": "https://source.tanstack.com/@sc30gsw",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "tanstack-source-osechi-ui",
+   "note": "Public、ログインなしで閲覧可。Solid 2.0向けコンポーネントライブラリで、formal/・.agents/・.claude/等を含む。MIT、main、410 branches、9,918 commits、PR Open 23 / Closed 881 / All 904、open issue 0、CI一覧公開、ルートREADME表示なし。GitHub同期表示あり。GitHub対応URLへの直接リンクは画面で未確認（推測で補わない）。",
+   "title": "TanStack Source: sc30gsw/osechi-ui",
+   "type": "本人のリポジトリ（TanStack Source）",
+   "url": "https://source.tanstack.com/@sc30gsw/osechi-ui",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "skillmd-sc30gsw",
+   "note": "検索で発見（2027-01-01）。本人名義スキル複数（agent-browser、tanstack-start、git-pr、sdd-pr等、2026-09公開）。全件の列挙と精読は深掘り工程。",
+   "title": "sc30gsw SkillMD",
+   "type": "本人のスキル共有アカウント",
+   "url": "https://skillmd.com/u/sc30gsw",
    "verified_on": "2027-01-01"
   }
  ]

@@ -16,14 +16,14 @@
   "last_digest_at": null
  },
  "counts": {
-  "sources": 20,
+  "sources": 23,
   "x_ledger": 12,
   "x_ledger_substantive": 10
  },
  "open_caveats": [
   "出生プログラムは工程4で停止し出生の検証は未実施。土台の統合はPRのマージをもって完了とする",
   "公開化は未完（現在private）。公開化の実施はメインの判断事項",
-  "TanStack Source上のアカウント・リポジトリと公開閲覧可否は未確認（oq-001）",
+  "TanStack Sourceの非公開リポジトリの有無のみ未確認（oq-001）。SkillMD全件列挙は未実施",
   "GitHub以外の置き場の全容は未確認（oq-002）",
   "Zenn・Qiita・Speaker Deckの件数は検索索引による参考値を含み直接測定は未実施（oq-004、oq-005）",
   "2026年分のX遡行は未着手"

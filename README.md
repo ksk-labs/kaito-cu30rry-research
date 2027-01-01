@@ -51,7 +51,7 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw）の A
 - AI エージェント開発・検証・pstack / Grok Bot / Cursor / Claude Code / Devin 運用と TanStack が中心。TypeScript / React 等は背景として扱う（決定の正はプロジェクト記録）
 - X の遡行調査は 2026-01-01 以降（2026年分を月単位で遡行し、2027年分は前方キャッチアップで追う）。それ以前への拡大は新しい決定が要る
 - X 以外のチャンネルは期間を設けず網羅的に扱う
-- 本人のリポジトリ・成果物は置き場を問わない。GitHub に限らず、TanStack Source、GitLab、Hugging Face、npm、Grok Bot テンプレート共有など、投稿・リンク先に出てくる置き場をすべて対象とし、見つけたら情報源台帳へ登録する。公開で読めないものは到達できない範囲として明示し、無いと断定しない
+- 本人のリポジトリ・成果物は置き場を問わない。GitHub に限らず、TanStack Source（@sc30gsw、公開リポジトリ17件を特定済み）、SkillMD、GitLab、Hugging Face、npm、Grok Bot テンプレート共有など、投稿・リンク先・検索で見つかる置き場をすべて対象とし、見つけたら情報源台帳へ登録する。読めないものは検索と別経路で調査してから未確認とする
 - 本人だけでなく第三者の情報も手がかりとして使う
 
 ## 追跡

@@ -46,8 +46,21 @@ X 以外の一次チャンネルの棚卸し記録。件数は実測したもの
 - 測定: 検索索引で確認（投稿70件、2026-12-20頃のクロール）。プロフィールに記事は Zenn に移行したと明記。直接測定は未実施。
 - 台帳化の要否: 背景として棚卸しに留める。AI 関連の実質的な記事があれば個別に登録する。
 
-## GitHub 以外のリポジトリ・成果物置き場
+## TanStack Source（@sc30gsw）
 
-- TanStack Source: 本人の利用を投稿で確認済み（2026-12-28）。アカウント名・リポジトリ名・URL と公開閲覧可否は未確認（oq-001）。到達できない範囲として記録し、無いと断定しない。
-- GitLab、Hugging Face、npm、Grok Bot テンプレート共有等: プロフィール・直近投稿・リンク先と X 検索の範囲では本人のアカウントへのリンクは見つかっていない。未確認であり、無いとは断定しない（oq-002）。
+- 測定: アカウントは検索で特定し、2027-01-01 16:27 JST にログインなし読み取り専用で確認。プロフィール https://source.tanstack.com/@sc30gsw （表示名 Kaito、Japan、X @cu30rry_ へのリンクあり、0 followers/following、公開スキルなし。プロフィール README は TypeScript engineer、React / Next.js / TanStack Start / ElysiaJS / Hono / Convex / Tailwind）。
+- 公開リポジトリ17件（全て Public、説明表示なし。URL 形式は https://source.tanstack.com/@sc30gsw/<名前> ）: osechi-ui、next13-airbnb-clone、plan-trip（open issue 7）、next15-slack-clone、fullstack-remix-app、react-native-memo-app、cairn、netflix-clone、organized-kindle-record、fate-hono-turso-sample、tanstack-rpc-comparison、space-x-changelogs、sc30gsw、ai-dashboard-with-generative-ui、resume、claude-code-customes、doggy-path。
+- GitHub 同期表示は osechi-ui のみ。他16件は2026-12-24更新表示。GitHub の公開リポジトリ18件との対応は、threadbear（fork）が Source 側一覧に無い点が差分であり、対応関係の精査は深掘り工程。
+- osechi-ui 詳細: MIT、main、410 branches、9,918 commits、PR Open 23 / Closed 881 / All 904、open issue 0、CI 一覧公開、ルート README 表示なし。Solid 2.0 向けコンポーネントライブラリで formal/・.agents/・.claude/ 等を含む。GitHub 対応 URL への直接リンクは画面で未確認（推測で補わない）。
+- 残る未確認: 非公開リポジトリの有無は公開画面では確認不可（oq-001）。
+- 台帳化の要否: 深掘り工程で Source 用の台帳を起こし、17件を台帳化する。osechi-ui は実質的な成果物として精読対象。
+
+## SkillMD（sc30gsw）
+
+- 測定: 検索で発見（2027-01-01）。https://skillmd.com/u/sc30gsw に本人名義スキル複数（agent-browser、tanstack-start、git-pr、sdd-pr 等、2026-09公開）。
+- 台帳化の要否: 成果物の置き場として棚卸し対象。深掘り工程で全件列挙し、実質的なスキルは台帳化する。
+
+## その他の置き場
+
+- GitLab、Hugging Face、npm、Grok Bot テンプレート共有等: プロフィール・直近投稿・リンク先と X 検索の範囲では本人のアカウントへのリンクは見つかっていない。未確認であり、無いとは断定しない（oq-002）。読めないものは検索機能と別経路で調査してから未確認とする（恒常規則の正本は `~/AGENTS.md` の同名項目）。
 - 発見時の手順: X 遡行と Zenn 精読で言及・リンクを見つけたら、その場で `data/sources.json` へ登録し、この棚卸しへ反映する（手順の正は `docs/x-sweep-procedure.md` のリンク先の扱い）。

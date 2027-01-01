@@ -50,7 +50,7 @@
 | X（@cu30rry_） | 投稿・返信 | `data/x-ledger.jsonl` | `docs/x-sweep-procedure.md`（遡行範囲は 2026-01-01 以降） |
 | Zenn（sc30gsw） | 記事・書籍・スクラップ | `data/web-ledger.jsonl`（深掘りで起こす） | この規約 |
 | GitHub（sc30gsw） | リポジトリ・成果物 | `data/github-ledger.jsonl`（深掘りで起こす） | この規約 |
-| GitHub 以外のリポジトリ置き場（TanStack Source、GitLab、Hugging Face、npm、Grok Bot テンプレート共有等） | リポジトリ・パッケージ・テンプレート | 置き場ごとに台帳を起こすか `data/web-ledger.jsonl` に含めるか、発見時にプロジェクト記録で決める | この規約。発見したらまず `data/sources.json` へ登録し、公開で読めないものは到達できない範囲として明記する |
+| GitHub 以外のリポジトリ置き場（TanStack Source @sc30gsw、SkillMD sc30gsw、GitLab、Hugging Face、npm、Grok Bot テンプレート共有等） | リポジトリ・パッケージ・テンプレート | 置き場ごとに台帳を起こすか `data/web-ledger.jsonl` に含めるか、発見時にプロジェクト記録で決める | この規約。発見したらまず `data/sources.json` へ登録し、公開で読めないものは到達できない範囲として明記する |
 | Speaker Deck（sc30gsw）・connpass 登壇 | 登壇資料・イベント | `data/web-ledger.jsonl`（深掘りで起こす） | この規約 |
 | 動画・ポッドキャスト・インタビュー | 動画・エピソード | 深掘りで台帳を起こす | この規約 |
 | ユーザー提供の写し | 元チャンネルの単位 | 元チャンネルの台帳 | プロジェクト記録の受け入れ手順＋この規約 |
