@@ -145,6 +145,7 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 - 2027-01-01: 出生プログラム（muse-workspace の scripts/bootstrap_repo.py、現行版を API で取得して使用）は工程3（リポジトリ生成）まで完了し、工程4（出生の記録の先行着地）で停止した。原因は課題・問題を参照。土台ファイルは出生ブランチ側にまとめて着地させ、統合は PR 経由とする。
 
 - 2027-01-01: X 遡行の2026年4月分を統合した。本人投稿72件（実質的50件）、純粋リポスト20件は対象外。最初の走査報告は実在しない status ID が混ざっていたため破棄し、前半・後半に分けて再取得した結果を正とした。VCSDD 公開、CLAUDE.md（AGENTS.md）> CLI > MCP、SDD は通常 plan で足りるという位置づけ、Zenn 記事4件（VCSDD・TanStack Start RSC・claude-doctor・Instant、いずれもリンク先で実在確認）を記録した。引用投稿の引用元URLは一部未取得で台帳 link_note に明記。情報源128件、X 台帳129件（実質的100件）。次の走査範囲は2026年5月分。
+- 2027-01-01: X 遡行の2026年5月分を統合した。本人投稿11件（実質的10件）、純粋リポスト6件は対象外。fate 記事（リンク先で実在確認、記事内リポジトリ fate-hono-turso-sample は API 200）と、AI 時代ほど基礎・人間らしさ・判断力が重要だという一連の発言を記録した。情報源140件、X 台帳140件（実質的110件）。次の走査範囲は2026年6月分。
 ## 課題・問題
 
 - 出生プログラムの工程4がガードに拒否される: 出生の記録（docs/project-record.md）の単一ファイル書き込みは、生成物 docs/feature-map.md の鮮度照合（scripts/generate_feature_map.py --check）を不合格にする（ファイル追加で生成値が変わるため）。単一ファイルの contents 書き込みでは feature map の再生成を同梱できない。あわせて、新規リポジトリは記録着地の許可リスト（muse-workspace の data/flow-allowlist.json）に未収録のため、docs/feature-map.md を含む main への直接着地も許可されない。迂回はせず、土台は PR 経由で統合し、許可リストへの収録と出生プログラム／ガード側の是正はメイン側の課題とする。出生の検証（工程9）は未実施であり、出生完了とは宣言しない。
