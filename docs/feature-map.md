@@ -39,7 +39,7 @@
 | 01-birth.md | `.scratch/bootstrap/issues/01-birth.md` | 出生チケット: kaito-cu30rry-research の出生 |
 | survey-state.json | `.scratch/survey-state.json` | キー: actions_runs, counts, next_actions, open_caveats, phase, project |
 | x-catchup-state.json | `.scratch/x-catchup-state.json` | キー: last_digest_at, last_run_at, note, status, watermark_from |
-| x-sweep-state.json | `.scratch/x-sweep-state.json` | キー: attempts, completed_through, last_dispatch_at, last_failure, next_range, scope |
+| x-sweep-state.json | `.scratch/x-sweep-state.json` | キー: attempts, completed_through, last_dispatch_at, last_failure, next_range, partial |
 
 ### data
 

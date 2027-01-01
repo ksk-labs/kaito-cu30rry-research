@@ -2,9 +2,16 @@
  "scope": "2026-01-01以降（2026年分を月単位で遡行、2027年分は前方キャッチアップ）",
  "completed_through": "2026-08",
  "next_range": "2026-09",
- "status": "not_started",
+ "status": "partial",
  "attempts": 0,
  "last_dispatch_at": "2027-01-01T16:42:00+09:00",
  "last_failure": null,
- "updated_at": "2027-01-01T18:20:57+09:00"
+ "updated_at": "2027-01-01T18:34:57+09:00",
+ "partial": {
+  "range": "2026-09",
+  "fetched": "9/24-9/30 complete (77), 9/23 partial (7 confirmed), 9/1-9/22 not started",
+  "source": ".scratch/integration-briefs/2026-09-partial.md",
+  "resume_cron": "kaito-x-sweep-resume-2026-09",
+  "resume_at": "2027-01-02T13:00:00+09:00"
+ }
 }
