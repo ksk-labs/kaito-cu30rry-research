@@ -260,6 +260,42 @@
    "type": "本人の成果物（拡張機能）",
    "url": "https://marketplace.visualstudio.com/items?itemName=sc30gsw.terminal-first-editor",
    "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2021184158123360380",
+   "note": "2026年2月分遡行（2027-01-01走査）で個別ページ確認。リンク先Zenn記事を開いて実在を確認済み。",
+   "title": "X投稿: Claude Code Agent Teamsのチーム設計記事の告知（2026-02-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2021184158123360380",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2022982218101166177",
+   "note": "2026年2月分遡行（2027-01-01走査）で個別ページ確認。リンク先はZenn Publication enechange_blogの記事で、著者kaito（sc30gsw）。記事を開いて実在を確認済み。",
+   "title": "X投稿: RPC比較記事を書いた告知（2026-02-15）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2022982218101166177",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "zenn-article-agent-teams-2026-02",
+   "note": "2027-01-01に開いて確認。team-builderスキル（24エージェント×83スキルから自動選定）の設計と、効果があったのは自動化そのものではなく設計パターンの体系化とアンチパターンの蓄積だったという結論。記事内にgithub.com/sc30gsw/claude-code-customesのteam-builderスキル埋め込み。本文の精読は深掘り工程。",
+   "title": "Zenn記事: Claude Code Agent Teamsを使ってわかったチーム設計の勘所と自動化の限界",
+   "type": "本人の記事",
+   "url": "https://zenn.dev/sc30gsw/articles/4eee68a83454a2",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "zenn-article-rpc-comparison-2026-02",
+   "note": "2027-01-01に開いて確認。Zenn Publication enechange_blog、著者kaito（sc30gsw）。State of JavaScript 2025でRPC系が上位だったことを受け、tRPC・oRPC・Hono・ElysiaJSをDXと保守性・OpenAPI生成で比較し、総合ではElysiaJSを推す。記事内にgithub.com/sc30gsw/tanstack-rpc-comparison埋め込み。本文の精読は深掘り工程。",
+   "title": "Zenn記事: RPC比較 tRPC・oRPC・Hono・Elysia 結局どれを選ぶべき？",
+   "type": "本人の記事（Publication）",
+   "url": "https://zenn.dev/enechange_blog/articles/6be1b73d3db81b",
+   "verified_on": "2027-01-01"
   }
  ]
 }

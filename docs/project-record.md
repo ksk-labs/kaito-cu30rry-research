@@ -140,6 +140,7 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 - 2027-01-01: TanStack Source の本人アカウント（@sc30gsw）を検索で特定し、公開リポジトリ17件をログインなしで列挙。SkillMD（sc30gsw）も検索で発見し棚卸し対象へ追加。情報源は23件になった。
 - 2027-01-01: 土台 PR（#2）がマージされ main へ統合された（API で確認）。記録着地の許可リスト（muse-workspace の data/flow-allowlist.json）には未収録のため、記録の着地は引き続き PR 経由とする。
 - 2027-01-01: X 遡行の2026年1月分を統合した。検索結果9件、本人の投稿3件（実質的3件、返信0）、純粋リポスト6件は対象外。Terminal First Editor（VS Code / Cursor 拡張）の公開と verified の告知、Clerk の MCP サーバーへの言及を記録した。両マーケットプレイスのリンク先は現在到達不可であり、検索と別経路の調査でも移転・改名先は見つからなかった（docs/non-x-inventory.md）。情報源29件、X 台帳15件（実質的13件）。次の走査範囲は2026年2月分。
+- 2027-01-01: X 遡行の2026年2月分を統合した。検索結果7件、本人の投稿3件（実質的2件、返信・引用0）、純粋リポスト4件は対象外。Claude Code Agent Teams のチーム設計記事と RPC 比較記事の告知を記録し、リンク先 Zenn 記事2件を開いて実在を確認した。情報源33件、X 台帳18件（実質的15件）。次の走査範囲は2026年3月分。着地は記録着地の許可リスト収録（muse-workspace PR #162 マージ済み）により直接着地の経路で行う。
 - 2027-01-01: 出生プログラム（muse-workspace の scripts/bootstrap_repo.py、現行版を API で取得して使用）は工程3（リポジトリ生成）まで完了し、工程4（出生の記録の先行着地）で停止した。原因は課題・問題を参照。土台ファイルは出生ブランチ側にまとめて着地させ、統合は PR 経由とする。
 
 ## 課題・問題
@@ -155,13 +156,12 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 - TanStack Source のアカウントと公開リポジトリ17件は特定・閲覧可を確認済み。非公開リポジトリの有無のみ未確認（oq-001）。SkillMD の全件列挙は未実施。
 - GitHub 以外の置き場の全容は未確認（oq-002）。
 - Zenn・Qiita・Speaker Deck の件数は検索索引による参考値を含み、直接測定は未実施（oq-004、oq-005）。
-- 2026年分の X 遡行は2026年1月分まで完了。2026年2月分以降は未着手である。
+- 2026年分の X 遡行は2026年2月分まで完了。2026年3月分以降は未着手である。
 - Terminal First Editor は現在 VS Code Marketplace（404）と Open VSX（Extension Not Found）の両方で到達不可。移転・改名先は検索でも見つからず、理由は未確認である。
 
 ## 次のアクション
 
 - [ ] 公開化の実施方法をメインが判断し、公開化後に API で visibility を実測してこの記録へ反映する（開始点: 土台 PR のマージ時）
-- [ ] 記録着地の許可リスト（muse-workspace の data/flow-allowlist.json）へ本リポジトリを他の調査リポジトリと同型に収録する（開始点: 土台 PR のマージ時。これが済むまで記録の着地は PR 経由）
 - [ ] Cron の配線をメインが行う: 日次 X キャッチアップと毎月15日の月次確認（開始点: 土台 PR のマージ時）
-- [ ] X 遡行を2026年2月分から継続する（開始点: 2026年1月分の統合完了時。手順は docs/x-sweep-procedure.md、状態は .scratch/x-sweep-state.json）
+- [ ] X 遡行を2026年3月分から継続する（開始点: 2026年2月分の統合完了時。手順は docs/x-sweep-procedure.md、状態は .scratch/x-sweep-state.json）
 - [ ] 深掘り: Zenn 記事・書籍の直接測定と精読、GitHub 全リポジトリの台帳化、Speaker Deck・connpass の棚卸し（開始点: 2026年1月分の遡行統合時、またはメインの指示時）
