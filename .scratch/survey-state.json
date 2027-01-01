@@ -1,0 +1,39 @@
+{
+ "project": "kaito-cu30rry-research",
+ "subject": "kaito (@cu30rry_)",
+ "updated_at": "2027-01-01T16:18:00+09:00",
+ "phase": "foundation",
+ "x_sweep": {
+  "scope": "2026-01-01以降（2026年分を月単位で遡行）",
+  "completed_through": null,
+  "next_range": "2026-01",
+  "status": "not_started",
+  "attempts": 0
+ },
+ "x_catchup": {
+  "watermark_from": "2027-01-01T16:18:00+09:00",
+  "status": "active",
+  "last_digest_at": null
+ },
+ "counts": {
+  "sources": 23,
+  "x_ledger": 12,
+  "x_ledger_substantive": 10
+ },
+ "open_caveats": [
+  "出生プログラムは工程4で停止し出生の検証は未実施。土台の統合はPRのマージをもって完了とする",
+  "公開化は未完（現在private）。公開化の実施はメインの判断事項",
+  "TanStack Sourceの非公開リポジトリの有無のみ未確認（oq-001）。SkillMD全件列挙は未実施",
+  "GitHub以外の置き場の全容は未確認（oq-002）",
+  "Zenn・Qiita・Speaker Deckの件数は検索索引による参考値を含み直接測定は未実施（oq-004、oq-005）",
+  "2026年分のX遡行は未着手"
+ ],
+ "next_actions": [
+  "土台PRの独立レビューとマージ（統合役）",
+  "公開化の実施方法の判断と実施後のvisibility実測（メイン）",
+  "記録着地の許可リストへの収録（メイン）",
+  "Cron配線: 日次Xキャッチアップと毎月15日の月次確認（メイン）",
+  "X遡行2026年1月分の開始"
+ ],
+ "actions_runs": []
+}

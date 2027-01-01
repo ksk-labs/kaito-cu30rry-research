@@ -1,0 +1,211 @@
+{
+ "sources": [
+  {
+   "grade": 1,
+   "id": "x-cu30rry-profile",
+   "note": "2027-01-01 16:12-16:18 JSTに読み取り専用で確認。bioは Software engineer & Tech lead in Japan. I build software with coding agents - pstack, Devin, Devin Bots, Cursor, GrokBot, Claude Code. 2020年11月参加、フォロワー8,000、フォロー669、投稿総数1,811件。プロフィールリンクは https://zenn.dev/sc30gsw 。",
+   "title": "kaito（@cu30rry_）Xプロフィール",
+   "type": "本人のXアカウント",
+   "url": "https://x.com/cu30rry_",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2106016427430043753",
+   "note": "固定投稿。リンク先のZenn書籍を開いて実在と著者kaitoを確認済み。",
+   "title": "固定投稿: Zennでpstackの本を執筆した告知（2026-10-02）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2106016427430043753",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "zenn-sc30gsw",
+   "note": "Xプロフィールリンクから開いて確認。プロフィールにGitHub sc30gswとX cu30rry_へのリンクあり。検索索引では記事99・書籍2・スクラップ2（2026-12-29頃のクロール）。件数の直接測定は未実施（docs/non-x-inventory.md）。",
+   "title": "kaito（sc30gsw）Zennプロフィール",
+   "type": "本人のZennアカウント",
+   "url": "https://zenn.dev/sc30gsw",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "zenn-book-pstack",
+   "note": "2026-10-02公開、無料。月2,500件のPRを支えた開発基盤を副題とする。検索索引では約113万字・全48章、本文更新2026-12-04。本文の精読は深掘り工程。",
+   "title": "Zenn書籍: Cursor pstack AIエージェントに開発を任せる環境をつくる",
+   "type": "本人の書籍",
+   "url": "https://zenn.dev/sc30gsw/books/080faba713547b",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "github-sc30gsw",
+   "note": "API実測（2027-01-01）: 公開リポジトリ18件、フォロワー20。Zenn書籍ページのリンクからも確認。リポジトリ一覧はdocs/non-x-inventory.md。",
+   "title": "sc30gsw（Kaito.K）GitHub",
+   "type": "本人のGitHubアカウント",
+   "url": "https://github.com/sc30gsw",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "speakerdeck-sc30gsw",
+   "note": "登壇資料内に @cu30rry_ とENECHANGE所属の明記あり。資料2件を検索で確認（RPC導入、Better Auth）。全資料の棚卸しは未実施。",
+   "title": "sc30gsw Speaker Deck",
+   "type": "本人の登壇資料アカウント",
+   "url": "https://speakerdeck.com/sc30gsw",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "speakerdeck-rpc-2026",
+   "note": "自己紹介に柿海斗（@cu30rry_）、ENECHANGE、業務はTypeScript/React/Next.js/TanStack Startと明記。Zenn記事とGitHubリポジトリ tanstack-rpc-comparison へのリンクあり。",
+   "title": "登壇資料: RPC導入で失敗するたった1つの理由（2026-04-23）",
+   "type": "本人の登壇資料",
+   "url": "https://files.speakerdeck.com/presentations/49a36dade6644d018ea9a57cbf0961a5/RPC%E5%B0%8E%E5%85%A5_%E5%A4%B1%E6%95%97%E3%81%AE%E7%90%86%E7%94%B1__1_.pdf",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "speakerdeck-better-auth-2026",
+   "note": "Offers DeepDive登壇（2026-08-04）の資料。自己紹介に柿海斗（@cu30rry_）、ENECHANGEと明記。",
+   "title": "登壇資料: AIが認証し、AIが認証を書く Better Authを理解する",
+   "type": "本人の登壇資料",
+   "url": "https://speakerdeck.com/sc30gsw/aigaren-zheng-si-aigaren-zheng-woshu-ku-ai-agent-shi-dai-noren-zheng-raiburari-better-authwoli-jie-suru",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 2,
+   "id": "connpass-better-auth-2026",
+   "note": "登壇者プロフィールにENECHANGEフロントエンドエンジニア柿海斗氏（@cu30rry_）、実務5年目と記載。",
+   "title": "connpass: BetterAuth 今TypeScriptで開発するなら認証は何が正解か（2026-08-04）",
+   "type": "登壇イベント公式ページ",
+   "url": "https://offers-jp.connpass.com/event/399802/",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 2,
+   "id": "connpass-rpc-2026",
+   "note": "登壇者としてENECHANGEフロントエンドエンジニア柿海斗氏（@cu30rry_）を記載。開催日の直接確認は未実施。",
+   "title": "connpass: TypeScriptでAPI開発するなら知っておきたいRPC",
+   "type": "登壇イベント公式ページ",
+   "url": "https://offers.connpass.com/event/388860/",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "qiita-curry30",
+   "note": "検索索引で確認。プロフィールに記事はZennに移行したと明記し https://zenn.dev/sc30gsw へリンク。投稿70件（検索索引、2026-12-20頃のクロール）。直接測定は未実施。",
+   "title": "kaito（@curry__30）Qiita",
+   "type": "本人のQiitaアカウント",
+   "url": "https://qiita.com/curry__30/contributions",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2137527232914669978",
+   "note": "使って5日くらい、予算が許せばGitHubを捨てたいレベルと述べる。本人のSourceアカウントは検索で特定済み（tanstack-source-sc30gsw）。",
+   "title": "TanStack SourceをNo.1のGit Forgeと評価する投稿（2026-12-28）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2137527232914669978",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138555004906512684",
+   "note": "TanStack Start×Solid 2.0、Oracles、DB、AI/Flue、Sourceを列挙。外部リンクなし。",
+   "title": "TanStackエコシステム推奨の投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138555004906512684",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138625218096566643",
+   "note": "8月のCloud Agents記事のバズとX運用再開、9月のSDD/VSDD/VCSDD・敵対的レビュー・Markdownを捨てpstack一本化、10月のpstack本執筆を挙げる。外部リンクなし。",
+   "title": "2026年の振り返り投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138625218096566643",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138581177472618647",
+   "note": "pstackは開発タスクでは将来不要になるが設計・プロトタイプでは使うとし、2027年はMulti Projectに合わせたワークフローにするつもりだと述べる。",
+   "title": "pstackの将来と2027年のMulti Project方針の投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138581177472618647",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138594515606716855",
+   "note": "pstackの大部分は縮小され決定論的・実証的にできる開発タスクでは全部外してよい一方、人間が担保・設計すべき入口と出口の質を高めるSkillは使い続けると述べる。引用元は @poteto の投稿。",
+   "title": "pstackの縮小可能性と入口・出口のSkillに関する引用投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138594515606716855",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138564064771297457",
+   "note": "Noodleは9ヶ月前から更新がなくメンテもされていないため使用はおすすめしないと述べる。",
+   "title": "Noodlはpstack+Grok Botの下位互換とする引用投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138564064771297457",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138576903925846237",
+   "note": "Grok 5のベンチマークが本当ならGrok BotのOuter・Inner Loop / Multi Projects・pstack構成がNo.1に返り咲くと述べる。",
+   "title": "Grok 5とOuter/Inner Loop構成に関する引用投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138576903925846237",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138447144768205262",
+   "note": "引用元は @elonmusk の投稿。pstackと新たなSkill・Multi Projectsと共に推奨できそうだと述べる。",
+   "title": "Grok 5への驚きの引用投稿（2026-12-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138447144768205262",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2138806663217852421",
+   "note": "新年の挨拶とGrok 5 Betaの早期アクセスリクエスト開始の告知。引用元は @poteto の投稿。",
+   "title": "Grok 5 Beta早期アクセス告知の引用投稿（2027-01-01）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2138806663217852421",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "tanstack-source-sc30gsw",
+   "note": "検索で特定し、2027-01-01 16:27 JSTにログインなし読み取り専用で確認。表示名Kaito、Japan、X @cu30rry_へのリンクあり、0 followers/following、公開スキルなし。プロフィールREADMEはTypeScript engineer、React/Next.js/TanStack Start/ElysiaJS/Hono/Convex/Tailwind。公開リポジトリ17件を列挙済み（docs/non-x-inventory.md）。非公開リポジトリの有無は画面では確認不可（oq-001）。",
+   "title": "sc30gsw TanStack Sourceプロフィール",
+   "type": "本人のTanStack Sourceアカウント",
+   "url": "https://source.tanstack.com/@sc30gsw",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "tanstack-source-osechi-ui",
+   "note": "Public、ログインなしで閲覧可。Solid 2.0向けコンポーネントライブラリで、formal/・.agents/・.claude/等を含む。MIT、main、410 branches、9,918 commits、PR Open 23 / Closed 881 / All 904、open issue 0、CI一覧公開、ルートREADME表示なし。GitHub同期表示あり。GitHub対応URLへの直接リンクは画面で未確認（推測で補わない）。",
+   "title": "TanStack Source: sc30gsw/osechi-ui",
+   "type": "本人のリポジトリ（TanStack Source）",
+   "url": "https://source.tanstack.com/@sc30gsw/osechi-ui",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "skillmd-sc30gsw",
+   "note": "検索で発見（2027-01-01）。本人名義スキル複数（agent-browser、tanstack-start、git-pr、sdd-pr等、2026-09公開）。全件の列挙と精読は深掘り工程。",
+   "title": "sc30gsw SkillMD",
+   "type": "本人のスキル共有アカウント",
+   "url": "https://skillmd.com/u/sc30gsw",
+   "verified_on": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "watermark_from": "2027-01-01T16:18:00+09:00",
+ "status": "active",
+ "last_run_at": null,
+ "last_digest_at": null,
+ "note": "土台構築時の初期確認（2027-01-01 16:12-16:18 JST）で直近投稿10件を取り込み済み。次回キャッチアップはwatermark_from以降を走査する。"
+}
