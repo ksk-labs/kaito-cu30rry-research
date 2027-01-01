@@ -1,12 +1,12 @@
 {
  "project": "kaito-cu30rry-research",
  "subject": "kaito (@cu30rry_)",
- "updated_at": "2027-01-01T16:42:00+09:00",
+ "updated_at": "2027-01-01T16:49:00+09:00",
  "phase": "x-sweep",
  "x_sweep": {
   "scope": "2026-01-01以降（2026年分を月単位で遡行）",
-  "completed_through": "2026-02",
-  "next_range": "2026-03",
+  "completed_through": "2026-03",
+  "next_range": "2026-04",
   "status": "not_started",
   "attempts": 0
  },
@@ -16,23 +16,25 @@
   "last_digest_at": null
  },
  "counts": {
-  "sources": 33,
-  "x_ledger": 18,
-  "x_ledger_substantive": 15
+  "sources": 74,
+  "x_ledger": 57,
+  "x_ledger_substantive": 50
  },
  "open_caveats": [
   "公開化は未完（現在private）。公開化の実施はメインの判断事項",
   "TanStack Sourceの非公開リポジトリの有無のみ未確認（oq-001）。SkillMD全件列挙は未実施",
   "GitHub以外の置き場の全容は未確認（oq-002）",
   "Zenn・Qiita・Speaker Deckの件数は検索索引による参考値を含み直接測定は未実施（oq-004、oq-005）",
-  "2026年分のX遡行は2026年2月分まで完了、2026年3月分以降が未着手",
-  "Terminal First Editorは現在両マーケットプレイスで到達不可。移転・改名先は検索でも見つからず理由は未確認"
+  "2026年分のX遡行は2026年3月分まで完了、2026年4月分以降が未着手",
+  "Terminal First Editorは現在両マーケットプレイスで到達不可。移転・改名先は検索でも見つからず理由は未確認",
+  "vsdd-claude-codeとelysiajs-cliは現在404。vcsdd-claude-codeもAPI 404で、改名・削除・非公開化のいずれかは未確認",
+  "2026年3月分の引用投稿の引用元URLは一部未取得（台帳link_noteに明記）"
  ],
  "next_actions": [
   "公開化の実施方法の判断と実施後のvisibility実測（メイン）",
   "記録着地の許可リストへの収録（メイン）",
   "Cron配線: 日次Xキャッチアップと毎月15日の月次確認（メイン）",
-  "X遡行2026年3月分の開始"
+  "X遡行2026年4月分の開始"
  ],
  "actions_runs": []
 }

@@ -29,7 +29,7 @@ kaito（柿海斗）の AI エージェント開発に関する投稿・発言�
 
 ## 記録
 
-土台構築（2027-01-01）の初期確認と、2026年分の月単位遡行で確定した事実を記録する。2026年1月分（本人投稿3件、純粋リポスト6件は対象外）と2026年2月分（本人投稿3件、うち実質的2件、純粋リポスト4件は対象外）は統合済み。各チャンネルの精読は深掘り工程で行う。
+土台構築（2027-01-01）の初期確認と、2026年分の月単位遡行で確定した事実を記録する。2026年1月分（本人投稿3件、純粋リポスト6件は対象外）と2026年2月分（本人投稿3件、うち実質的2件、純粋リポスト4件は対象外）と2026年3月分（本人投稿39件、うち実質的35件、純粋リポスト15件は対象外。03-01〜03-15は本人投稿なし）は統合済み。各チャンネルの精読は深掘り工程で行う。
 
 ### 2026-01-23: VSCode拡張「Terminal First Editor」を公開したと告知した
 
@@ -80,6 +80,46 @@ kaito（柿海斗）の AI エージェント開発に関する投稿・発言�
 - 内容の裏付け: あり（zenn-article-rpc-comparison-2026-02。記事の実在と結論は Zenn 側で確認。比較の妥当性そのものは本人の見解）
 - 主張の状態: 新規
 - メモ: 参照先: https://x.com/cu30rry_/status/2022982218101166177 、https://zenn.dev/enechange_blog/articles/6be1b73d3db81b 。記事内に github.com/sc30gsw/tanstack-rpc-comparison 埋め込み。2026-04-23 登壇資料（speakerdeck-rpc-2026）の前提として追う。
+
+### 2026-03-17〜2026-03-18: Environment > Context > Prompt と、環境を育てる考え方を繰り返し述べた
+
+- 要約: Claude Opus の優位と Environment > Context > Prompt という優先順位、生成AI活用には基礎力・設計力が要ること、AIは環境とコンテキストであり仕様書を一元管理すべきこと、AI環境はプロジェクトとともに育てるものだという考えを、引用と投稿で繰り返し述べた。ハーネスは environment engineering の一部だという2026-03-27の投稿も同じ線にある。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2033694170607718898、x-2033802090116747707、x-2034243433007898678、x-2034247790050914525、x-2037479408492331044
+- 出所の確かさ: 高（2027-01-01 の2026年3月分遡行で本人の投稿を個別ページ確認）
+- 内容の裏付け: 対象外（本人の見解・方法論の表明が主題）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/cu30rry_/status/2033694170607718898 、https://github.com/affaan-m/ECC 。主張監査 claim-008。2026年9月の pstack 一本化（claim-001）の前提として追う。
+
+### 2026-03-21: ElysiaJS用CLIツールを公開したと告知した
+
+- 要約: ElysiaJS 用 CLI ツールを GitHub（sc30gsw/elysiajs-cli）で公開したと告知した。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2035164448533684539、github-elysiajs-cli
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: なし（リンク先は2027-01-01確認時点で404。Web検索でも移転・改名先は見つからず、現在の公開ページでは裏付けられない）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/cu30rry_/status/2035164448533684539 、https://github.com/sc30gsw/elysiajs-cli 。現況調査は docs/non-x-inventory.md。
+
+### 2026-03-24: Claude Code フロントエンド特化設定のまとめ記事を公開した
+
+- 要約: Claude Code のフロントエンド特化設定をまとめた Zenn 記事（enechange_blog）を告知した。同日、Sakana Chat の公開と解説についても投稿した。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2036338371879178616、zenn-article-claude-code-frontend-2026-03、x-2036277621588369585
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: あり（zenn-article-claude-code-frontend-2026-03。記事の実在はリンク先で確認。本文の精読は深掘り工程）
+- 主張の状態: 新規
+- メモ: 参照先: https://zenn.dev/enechange_blog/articles/9288d67beed7b4 。
+
+### 2026-03-28〜2026-03-30: VSDD の Claude Code プラグイン（vsdd-claude-code）を公開し、Zenn で解説した
+
+- 要約: 原典 VSDD（dollspace-gay の Gist）を改変した vsdd-claude-code を GitHub で公開し、ワークフロー・原典からの改変点・導入方法を返信で説明した。2026-03-30には VSDD の Claude Code プラグインを作ったことを Zenn（enechange_blog）で解説し、shio の OcDD と自分の VSDD が Zenn トレンド入りしたと述べた。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2037803507718439365、x-2037803606481698965、x-2037803652916957549、x-2037803782474723398、x-2038363468676604036、x-2038573541411696700、github-vsdd-claude-code、zenn-article-vsdd-plugin-2026-03、gist-vsdd-original
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: なし（GitHub リポジトリは2027-01-01確認時点で404。検索で sc30gsw/vcsdd-claude-code が見つかったがそちらも API 404 であり、現在の公開ページでは裏付けられない。Zenn 記事の実在はリンク先で確認できる）
+- 主張の状態: 新規
+- メモ: 参照先: https://github.com/sc30gsw/vsdd-claude-code 、https://zenn.dev/enechange_blog/articles/1373752d9713b3 、https://gist.github.com/dollspace-gay/42a468f5c8da0f9d43c9c1e6ee77a6f3 。現況調査は docs/non-x-inventory.md、主張監査 claim-009。2026年9月の SDD・VSDD・VCSDD の経緯（claim-001）の起点として追う。
 
 ### 2026-10-02: Zenn で pstack の書籍を公開した
 
