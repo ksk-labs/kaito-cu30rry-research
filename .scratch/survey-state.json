@@ -1,12 +1,12 @@
 {
  "project": "kaito-cu30rry-research",
  "subject": "kaito (@cu30rry_)",
- "updated_at": "2027-01-01T17:47:34+09:00",
+ "updated_at": "2027-01-01T18:20:57+09:00",
  "phase": "x-sweep",
  "x_sweep": {
   "scope": "2026-01-01以降（2026年分を月単位で遡行）",
-  "completed_through": "2026-06",
-  "next_range": "2026-07",
+  "completed_through": "2026-08",
+  "next_range": "2026-09",
   "status": "not_started",
   "attempts": 0
  },
@@ -16,9 +16,9 @@
   "last_digest_at": null
  },
  "counts": {
-  "sources": 157,
-  "x_ledger": 154,
-  "x_ledger_substantive": 123
+  "sources": 258,
+  "x_ledger": 269,
+  "x_ledger_substantive": 223
  },
  "open_caveats": [
   "公開化は未完（現在private）。公開化の実施はメインの判断事項",
@@ -28,16 +28,14 @@
   "Terminal First Editorは現在両マーケットプレイスで到達不可。移転・改名先は検索でも見つからず理由は未確認",
   "vsdd-claude-codeとelysiajs-cliは現在404。vcsdd-claude-codeもAPI 404で、改名・削除・非公開化のいずれかは未確認",
   "2026年3月分の引用投稿の引用元URLは一部未取得（台帳link_noteに明記）",
-  "2026年分のX遡行は2026-06分まで完了、2026-07分以降が未着手",
-  "my-eve-first-agentは現在API 404。検索でも移転・改名先は見つからず理由は未確認"
+  "my-eve-first-agentは現在API 404。検索でも移転・改名先は見つからず理由は未確認",
+  "2026年分のX遡行は2026-08分まで完了、2026-09分以降が未着手"
  ],
  "next_actions": [
   "公開化の実施方法の判断と実施後のvisibility実測（メイン）",
   "記録着地の許可リストへの収録（メイン）",
   "Cron配線: 日次Xキャッチアップと毎月15日の月次確認（メイン）",
-  "X遡行2026-05分の開始",
-  "X遡行2026-06分の開始",
-  "X遡行2026-07分の開始"
+  "X遡行2026-09分の開始"
  ],
  "actions_runs": []
 }

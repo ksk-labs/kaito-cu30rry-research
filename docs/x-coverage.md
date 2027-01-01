@@ -22,8 +22,8 @@ X 遡行調査（2026-01-01 以降）の網羅状態を月単位で管理する�
 | 2026-04 | 完了 | 72（50） | 2027-01-01走査（前半・後半に分けて再取得。最初の報告は実在しないstatus IDが混ざっていたため破棄）。本人投稿72件（実質的50件）、純粋リポスト20件は対象外（前半10件: 04-16 @ikemo__、04-16 @ino0123p、04-14 @tannerlinsley、04-13 @Shin_Engineer、04-12 @gorou_178、04-10 @minorun365、04-09 @Shin_Engineer、04-04 @okikusan_public、04-02 @09pauai、03-31 @kspub_kodansha。後半10件: 04-23 @maaai12121×2、04-23 @yamayama_studio、04-21 @shio_shoppaize、04-20 @Offers_jp、04-19 @shio_shoppaize、04-17 @iriya0624、04-16 @ikemo、04-16 @ino0123p、04-12 @gorou_178）。引用投稿の引用元URLは一部未取得で台帳 link_note に明記。本人のZenn記事4件（VCSDD、TanStack Start RSC、claude-doctor、Instant）はリンク先を開いて実在を確認 |
 | 2026-05 | 完了 | 11（10） | 2027-01-01走査。本人投稿11件（実質的10件）、純粋リポスト6件は対象外（05-27 @saltyAom、05-27 @yusukebe、05-19 @zenn_dev、05-19 @cnakazawa、05-04 @someone7140、05-02 @Offers_hogehoge）。fate記事はリンク先を開いて実在を確認し、記事内リポジトリ sc30gsw/fate-hono-turso-sample はAPI 200で公開を確認。引用投稿の引用元URLは一部未取得で台帳 link_note に明記 |
 | 2026-06 | 完了 | 14（13） | 2027-01-01走査。本人投稿14件（実質的13件）、純粋リポスト1件は対象外（06-18 @keita_kn_web）。Eve記事とGenerative UI記事はリンク先を開いて実在を確認。記事内リポジトリ ai-dashboard-with-generative-ui はAPI 200、my-eve-first-agent はAPI 404で検索でも移転・改名先は見つからなかった。引用投稿の引用元URLは一部未取得で台帳 link_note に明記 |
-| 2026-07 | 未着手 | 0 | |
-| 2026-08 | 未着手 | 0 | 本人の振り返りでは X 運用再開と Cloud Agents 記事のバズがあった月（oq-006） |
+| 2026-07 | 完了 | 6（2） | 2027-01-01走査。本人投稿6件（実質的2件）、純粋リポスト2件は対象外（07-15 @Offers_jp。08-01 @Offers_jp は範囲外）。引用投稿の引用元URLは未取得で台帳 link_note に明記 |
+| 2026-08 | 完了 | 109（98） | 2027-01-01走査。本人投稿109件（実質的98件）、純粋リポスト8件は対象外（08-31 Elon、08-27 shimabu、08-14 Offers、08-05 shimabu、08-04 iktakahiro、08-04 maaai×2、08-01 Offers）。クラウドエージェント記事（zenn-article-cloud-agents-2026-08）はリンク先を開いて実在と内容を確認。引用投稿の引用元URLは一部未取得で台帳 link_note に明記 |
 | 2026-09 | 未着手 | 0 | 本人の振り返りでは pstack 一本化の月 |
 | 2026-10 | 未着手 | 1（1） | 固定投稿（2026-10-02）のみ取り込み済み。月の走査は未実施 |
 | 2026-11 | 未着手 | 0 | |
