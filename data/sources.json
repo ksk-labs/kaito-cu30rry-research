@@ -1259,6 +1259,159 @@
    "url": "https://github.com/sc30gsw/fate-hono-turso-sample",
    "note": "fate記事（zenn-article-fate-2026-05）内のサンプルリポジトリ。2027-01-01にGitHub APIで200・公開を確認。棚卸し一覧（docs/non-x-inventory.md）にも既載。",
    "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2070648491299541389",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Generative UIとOpenUIに関する自著Zenn記事を案内した。（2026-06-27）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2070648491299541389",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2068202483953090857",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: 英語が最重要のプログラミング言語であるというKarpathyの投稿を引用した。（2026-06-20）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2068202483953090857",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2067582128632869080",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Vercel Eveに関する自著Zenn記事を案内した。（2026-06-18）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2067582128632869080",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064908267411882278",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: コーディングの民主化により言語化力の価値が上がると述べた。（2026-06-11）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064908267411882278",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064855839236931701",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: 何を作るか・なぜ作るかが重要だと述べた。（2026-06-11）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064855839236931701",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064467066967724159",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Fable 5とMythos 5のまとめスレッドの冒頭を投稿した。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064467066967724159",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064467278079644128",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Fable 5とMythos 5の違いを説明した。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064467278079644128",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064470029408829897",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Fable 5とMythos 5の性能と実例を説明した。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064470029408829897",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064470112972009753",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: 長時間タスクとメモリについて説明した。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064470112972009753",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064470301547917658",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: API価格と利用方法を説明した。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064470301547917658",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064470648135749745",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: 開発現場での活かし方を説明した。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064470648135749745",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2064470837437333831",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Fable 5とMythos 5のまとめを述べた。（2026-06-10）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2064470837437333831",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2061556581335212479",
+   "note": "2026年6月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: AIがうまくいかないときは聞き方を見直すべきだと述べた。（2026-06-02）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2061556581335212479",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "id": "zenn-article-eve-2026-06",
+   "grade": 1,
+   "type": "本人の記事（Publication）",
+   "title": "Zenn記事: Eve AIエージェントはディレクトリになる — Vercel発のエージェントフレームワークを触ってみた",
+   "url": "https://zenn.dev/enechange_blog/articles/a03d6a17af036c",
+   "note": "2026-06-18の本人の投稿（x-2067582128632869080）のリンク先。2027-01-01に開いて本文を確認。草稿はEve製の記事執筆エージェントが書き本人が最終レビューしたと記事冒頭に明記。本文の精読は深掘り工程。",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "id": "github-my-eve-first-agent",
+   "grade": 1,
+   "type": "本人のリポジトリ",
+   "title": "GitHub: sc30gsw/my-eve-first-agent",
+   "url": "https://github.com/sc30gsw/my-eve-first-agent",
+   "note": "Eve記事（zenn-article-eve-2026-06）内のリポジトリ。2027-01-01確認時点でGitHub API 404。Web検索でも移転・改名先は見つからなかった。削除・非公開化等の理由は未確認であり、無いと断定しない。",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "id": "zenn-article-generative-ui-openui-2026-06",
+   "grade": 1,
+   "type": "本人の記事（Publication）",
+   "title": "Zenn記事: Generative UIにJSONは最適なのか？ OpenUIという選択肢",
+   "url": "https://zenn.dev/enechange_blog/articles/d7320f1247b785",
+   "note": "2026-06-27の本人の投稿（x-2070648491299541389）のリンク先。2027-01-01に開いて本文を確認。本文の精読は深掘り工程。",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "id": "github-ai-dashboard-with-generative-ui",
+   "grade": 1,
+   "type": "本人のリポジトリ",
+   "title": "GitHub: sc30gsw/ai-dashboard-with-generative-ui",
+   "url": "https://github.com/sc30gsw/ai-dashboard-with-generative-ui",
+   "note": "Generative UI記事（zenn-article-generative-ui-openui-2026-06）内のサンプルリポジトリ。2027-01-01にGitHub APIで200・公開を確認。棚卸し一覧（docs/non-x-inventory.md）にも既載。",
+   "verified_on": "2027-01-01"
   }
  ]
 }
