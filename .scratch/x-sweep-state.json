@@ -1,10 +1,10 @@
 {
  "scope": "2026-01-01以降（2026年分を月単位で遡行、2027年分は前方キャッチアップ）",
- "completed_through": "2026-06",
- "next_range": "2026-07",
+ "completed_through": "2026-07",
+ "next_range": "2026-08",
  "status": "not_started",
  "attempts": 0,
  "last_dispatch_at": "2027-01-01T16:42:00+09:00",
  "last_failure": null,
- "updated_at": "2027-01-01T17:47:34+09:00"
+ "updated_at": "2027-01-01T17:51:17+09:00"
 }

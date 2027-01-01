@@ -1412,6 +1412,24 @@
    "url": "https://github.com/sc30gsw/ai-dashboard-with-generative-ui",
    "note": "Generative UI記事（zenn-article-generative-ui-openui-2026-06）内のサンプルリポジトリ。2027-01-01にGitHub APIで200・公開を確認。棚卸し一覧（docs/non-x-inventory.md）にも既載。",
    "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2082808093294182899",
+   "note": "2026年7月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: LLMクラウド開発に熱中しているとし、並行作業と待ち時間の削減について述べた。（2026-07-30）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2082808093294182899",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2081297987683442787",
+   "note": "2026年7月分遡行（2027-01-01走査）で個別ページ確認。",
+   "title": "X投稿: Opus 5は計画向きで、コーディングはGPT-5.6やSonnet 5が向くと（2026-07-26）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2081297987683442787",
+   "verified_on": "2027-01-01"
   }
  ]
 }
