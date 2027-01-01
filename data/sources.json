@@ -206,6 +206,60 @@
    "type": "本人のスキル共有アカウント",
    "url": "https://skillmd.com/u/sc30gsw",
    "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2014658235102593425",
+   "note": "2026年1月分遡行（2027-01-01走査）で個別ページ確認。リンク先VS Code Marketplaceは確認時点で404。現況調査はdocs/non-x-inventory.md。",
+   "title": "X投稿: VSCode拡張Terminal First Editorを作った告知（2026-01-23）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2014658235102593425",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2016063008204857767",
+   "note": "2026年1月分遡行（2027-01-01走査）で個別ページ確認。リンク先Open VSXは確認時点でExtension Not Found。現況調査はdocs/non-x-inventory.md。",
+   "title": "X投稿: Terminal First Editorがverifiedされた告知（2026-01-27）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2016063008204857767",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "x-2017417854371643730",
+   "note": "2026年1月分遡行（2027-01-01走査）で個別ページ確認。@timneutkensの2026-01-28投稿への引用。リンク先はClerk公式changelog。",
+   "title": "X投稿: ClerkのMCPサーバーを歓迎しドキュメントのインデックス提供を求めた（2026-01-31）",
+   "type": "本人のX投稿",
+   "url": "https://x.com/cu30rry_/status/2017417854371643730",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 2,
+   "id": "clerk-mcp-changelog-2026-01-20",
+   "note": "2026-01-31の本人の投稿（x-2017417854371643730）のリンク先。Clerk公式の変更履歴。",
+   "title": "Clerk公式changelog: Clerk MCP Server（2026-01-20）",
+   "type": "第三者の公式ページ",
+   "url": "https://clerk.com/changelog/2026-01-20-clerk-mcp-server",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "open-vsx-terminal-first-editor",
+   "note": "本人の2026-01-27投稿のリンク先。2027-01-01確認時点でExtension Not Found表示、公式APIも404。検索（Web検索、site検索）でも移転・改名先は見つからなかった。削除・非公開化等の理由は未確認であり、無いと断定しない。",
+   "title": "Open VSX: sc30gsw/terminal-first-editor",
+   "type": "本人の成果物（拡張機能）",
+   "url": "https://open-vsx.org/extension/sc30gsw/terminal-first-editor",
+   "verified_on": "2027-01-01"
+  },
+  {
+   "grade": 1,
+   "id": "vscode-marketplace-terminal-first-editor",
+   "note": "本人の2026-01-23投稿のリンク先。2027-01-01確認時点で404。検索（Web検索、site検索）でも移転・改名先は見つからなかった。削除・非公開化等の理由は未確認であり、無いと断定しない。",
+   "title": "VS Code Marketplace: sc30gsw.terminal-first-editor",
+   "type": "本人の成果物（拡張機能）",
+   "url": "https://marketplace.visualstudio.com/items?itemName=sc30gsw.terminal-first-editor",
+   "verified_on": "2027-01-01"
   }
  ]
 }
