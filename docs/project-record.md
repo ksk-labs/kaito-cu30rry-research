@@ -144,6 +144,7 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 - 2027-01-01: X 遡行の2026年3月分を統合した。本人投稿39件（実質的35件、03-01〜03-15は本人投稿なし）、純粋リポスト15件は対象外。VSDD プラグイン公開、Environment > Context > Prompt、ElysiaJS用CLI公開等を記録した。vsdd-claude-code と elysiajs-cli は現在404であり、検索で見つかった vcsdd-claude-code も API 404（現況調査は docs/non-x-inventory.md）。引用投稿の引用元URLは一部未取得で台帳 link_note に明記。情報源74件、X 台帳57件（実質的50件）。次の走査範囲は2026年4月分。
 - 2027-01-01: 出生プログラム（muse-workspace の scripts/bootstrap_repo.py、現行版を API で取得して使用）は工程3（リポジトリ生成）まで完了し、工程4（出生の記録の先行着地）で停止した。原因は課題・問題を参照。土台ファイルは出生ブランチ側にまとめて着地させ、統合は PR 経由とする。
 
+- 2027-01-01: X 遡行の2026年4月分を統合した。本人投稿72件（実質的50件）、純粋リポスト20件は対象外。最初の走査報告は実在しない status ID が混ざっていたため破棄し、前半・後半に分けて再取得した結果を正とした。VCSDD 公開、CLAUDE.md（AGENTS.md）> CLI > MCP、SDD は通常 plan で足りるという位置づけ、Zenn 記事4件（VCSDD・TanStack Start RSC・claude-doctor・Instant、いずれもリンク先で実在確認）を記録した。引用投稿の引用元URLは一部未取得で台帳 link_note に明記。情報源128件、X 台帳129件（実質的100件）。次の走査範囲は2026年5月分。
 ## 課題・問題
 
 - 出生プログラムの工程4がガードに拒否される: 出生の記録（docs/project-record.md）の単一ファイル書き込みは、生成物 docs/feature-map.md の鮮度照合（scripts/generate_feature_map.py --check）を不合格にする（ファイル追加で生成値が変わるため）。単一ファイルの contents 書き込みでは feature map の再生成を同梱できない。あわせて、新規リポジトリは記録着地の許可リスト（muse-workspace の data/flow-allowlist.json）に未収録のため、docs/feature-map.md を含む main への直接着地も許可されない。迂回はせず、土台は PR 経由で統合し、許可リストへの収録と出生プログラム／ガード側の是正はメイン側の課題とする。出生の検証（工程9）は未実施であり、出生完了とは宣言しない。
@@ -157,14 +158,14 @@ kaito（柿海斗、X: @cu30rry_、GitHub / Zenn / Speaker Deck: sc30gsw、ENECH
 - TanStack Source のアカウントと公開リポジトリ17件は特定・閲覧可を確認済み。非公開リポジトリの有無のみ未確認（oq-001）。SkillMD の全件列挙は未実施。
 - GitHub 以外の置き場の全容は未確認（oq-002）。
 - Zenn・Qiita・Speaker Deck の件数は検索索引による参考値を含み、直接測定は未実施（oq-004、oq-005）。
-- 2026年分の X 遡行は2026年3月分まで完了。2026年4月分以降は未着手である。
+- 2026年分の X 遡行は2026-04分まで完了。2026-05分以降は未着手である。
 - vsdd-claude-code と elysiajs-cli は現在404。vcsdd-claude-code も API 404 で、改名・削除・非公開化のいずれかは未確認である。
-- 2026年3月分の引用投稿の引用元URLは一部未取得である（台帳 link_note に明記）。
+- 2026年3月分・4月分の引用投稿の引用元URLは一部未取得である（台帳 link_note に明記）。
 - Terminal First Editor は現在 VS Code Marketplace（404）と Open VSX（Extension Not Found）の両方で到達不可。移転・改名先は検索でも見つからず、理由は未確認である。
 
 ## 次のアクション
 
 - [ ] 公開化の実施方法をメインが判断し、公開化後に API で visibility を実測してこの記録へ反映する（開始点: 土台 PR のマージ時）
 - [ ] Cron の配線をメインが行う: 日次 X キャッチアップと毎月15日の月次確認（開始点: 土台 PR のマージ時）
-- [ ] X 遡行を2026年4月分から継続する（開始点: 2026年3月分の統合完了時。手順は docs/x-sweep-procedure.md、状態は .scratch/x-sweep-state.json）
+- [ ] X 遡行を2026-05分から継続する（開始点: 2026-04分の統合完了時。手順は docs/x-sweep-procedure.md、状態は .scratch/x-sweep-state.json）
 - [ ] 深掘り: Zenn 記事・書籍の直接測定と精読、GitHub 全リポジトリの台帳化、Speaker Deck・connpass の棚卸し（開始点: 2026年1月分の遡行統合時、またはメインの指示時）

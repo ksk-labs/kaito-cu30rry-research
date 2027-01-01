@@ -121,6 +121,56 @@ kaito（柿海斗）の AI エージェント開発に関する投稿・発言�
 - 主張の状態: 新規
 - メモ: 参照先: https://github.com/sc30gsw/vsdd-claude-code 、https://zenn.dev/enechange_blog/articles/1373752d9713b3 、https://gist.github.com/dollspace-gay/42a468f5c8da0f9d43c9c1e6ee77a6f3 。現況調査は docs/non-x-inventory.md、主張監査 claim-009。2026年9月の SDD・VSDD・VCSDD の経緯（claim-001）の起点として追う。
 
+### 2026-04-01〜2026-04-04: VCSDD（VSDD × CoDD）を開発・公開し、初めて2桁Starを得た
+
+- 要約: Devin Review と VSDD から PR へ進む開発フローを紹介し（04-01）、VSDD に CoDD の整合性追跡を統合した VCSDD プラグインを開発して Zenn で解説した（04-03）。04-04には VCSDD が初めて2桁の Star を得たと報告し、CoDD 記事・VSDD 仕様 Gist・VCSDD 記事へのリンクを案内した。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2039185620476780927、x-2039854423984554292、x-2040191031673770338、zenn-article-vcsdd-2026-04
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: あり（zenn-article-vcsdd-2026-04。記事の実在と内容はリンク先で確認。記事内リンクの github.com/sc30gsw/vcsdd-claude-code は現在 API 404 で、リポジトリ自体は裏付けられない）
+- 主張の状態: 新規
+- メモ: 参照先: https://zenn.dev/enechange_blog/articles/bbb8b3c2fff1f6 。2026年3月の VSDD プラグイン公開（claim-009）の続編であり、9月の pstack 一本化（claim-001）へ至る経緯として追う。主張監査 claim-010。
+
+### 2026-04-06〜2026-04-08: prompt→context→harness と、コンテキスト中心のハーネス観を述べた
+
+- 要約: 重要点は prompt から context、そして harness へ移ったとし（04-06）、Sonnet 多め・長い session はリセットという運用、AI をパートナーとして harness する力、組織として AI をどう活かすか、非エンジニアとの前提知識の差を述べた。04-08にはモデルの使い分けとコンテキストが一番いいハーネスだとし、認証は Clerk が一番好きだと述べた。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2041115199311106228、x-2041111424328515982、x-2041285675816038892、x-2041474819540099549、x-2041491229918298417、x-2041726385732120798、x-2041731369349660872
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: 対象外（方法論・見解の表明が主題）
+- 主張の状態: 再確認された（2026年3月の Environment > Context > Prompt、claim-008 の系譜）
+- メモ: 引用投稿の引用元URLは未取得（台帳 link_note）。
+
+### 2026-04-13〜2026-04-15: TanStack Start 推しと RSC 記事、技術選定の重要性
+
+- 要約: ハーネスでは技術選定が非常に重要だとし（04-13）、React で最も熱いのは TanStack Start だと述べた（04-14）。04-15にはお気に入りの Web 開発スタックを挙げ、TanStack Start の RSC を解説する Zenn 記事を案内した。04-10には TanStack Code Mode の長文解説も投稿している。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2043660025915408825、x-2043786916202721493、x-2044344947994984618、x-2044160943303864366、x-2042363140873339027、zenn-article-tanstack-start-rsc-2026-04
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: あり（zenn-article-tanstack-start-rsc-2026-04。記事の実在はリンク先で確認。評価そのものは本人の見解）
+- 主張の状態: 再確認された（claim-005 の TanStack エコシステム推奨の系譜）
+- メモ: 参照先: https://zenn.dev/enechange_blog/articles/e656fa295deb3f 。
+
+### 2026-04-21〜2026-04-23: SDD・VSDD の位置づけを限定し、Claude Code 約1年の経験を述べた
+
+- 要約: マルチエージェントは非同期作業に向き SDD は plan を真実の置き場にするとし、VSDD・SDD はバイブコーディングで力を発揮するが通常の開発では plan で足りると位置づけた（04-22）。Cursor の DX・UI とテンポ感も評価した。04-23には Claude Code を約1年使い、AI 推進環境の有無で経験値に差が出ると述べた。04-21には claude-doctor で rule 化を自動化する Zenn 記事を案内し、データすなわち Context が全てだと述べた。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2046864292973302216、x-2046865388835889537、x-2046874499782766965、x-2047204689062838483、x-2046577537321726343、zenn-article-claude-doctor-2026-04
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: あり（zenn-article-claude-doctor-2026-04。記事の実在はリンク先で確認。位置づけの主張自体は本人の見解）
+- 主張の状態: 改訂された（3月の VSDD 推進から、通常開発では plan で足りるという限定が付いた）
+- メモ: 主張監査 claim-012。9月の Markdown を捨て pstack 一本化（claim-001）への変化として追う。
+
+### 2026-04-28〜2026-04-29: CLAUDE.md > CLI > MCP と、Instant・local-first 記事
+
+- 要約: AI への情報提供の優先順位は CLAUDE.md（AGENTS.md）が最上位、次が CLI、MCP は最後だと述べ（04-28）、コンテキストはローカル管理を優先するとした（04-29）。同日、Instant と local-first の有効性を論じる Zenn 記事を案内した。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2049022442912289031、x-2049373332991287323、x-2049398692344455388、zenn-article-instant-local-first-2026-04
+- 出所の確かさ: 高（本人の投稿を個別ページ確認）
+- 内容の裏付け: あり（zenn-article-instant-local-first-2026-04。記事の実在はリンク先で確認。優先順位の主張自体は本人の見解）
+- 主張の状態: 新規
+- メモ: 参照先: https://zenn.dev/enechange_blog/articles/a39bd748caa861 。主張監査 claim-011。
+
 ### 2026-10-02: Zenn で pstack の書籍を公開した
 
 - 要約: Zenn で初の本として、Cursor の pstack を解説する書籍「Cursor pstack AIエージェントに開発を任せる環境をつくる ―月2,500件のPRを支えた開発基盤とは？」を公開し、X の固定投稿で告知した。pstack がなぜエージェントとの開発を圧倒的に進められるのかに加え、全 Skill・Principles・Playbook を詳細に解説するとのこと。
