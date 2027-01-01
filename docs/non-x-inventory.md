@@ -60,7 +60,15 @@ X 以外の一次チャンネルの棚卸し記録。件数は実測したもの
 - 測定: 検索で発見（2027-01-01）。https://skillmd.com/u/sc30gsw に本人名義スキル複数（agent-browser、tanstack-start、git-pr、sdd-pr 等、2026-09公開）。
 - 台帳化の要否: 成果物の置き場として棚卸し対象。深掘り工程で全件列挙し、実質的なスキルは台帳化する。
 
+## Open VSX / VS Code Marketplace（sc30gsw）
+
+- 測定: 2026年1月分の遡行（2027-01-01走査）で、本人の投稿から成果物の置き場として発見した。VS Code 拡張「Terminal First Editor」（publisher: sc30gsw）。
+- 投稿時点のリンク先: VS Code Marketplace https://marketplace.visualstudio.com/items?itemName=sc30gsw.terminal-first-editor （2026-01-23告知）、Open VSX https://open-vsx.org/extension/sc30gsw/terminal-first-editor （2026-01-27、verified の告知）。
+- 現在の状態（2027-01-01確認）: Marketplace は404、Open VSX は Extension Not Found 表示で公式 API（/api/sc30gsw/terminal-first-editor）も404。
+- 現況調査（読めないものは検索と別経路で調査する恒常規則に従う）: Web検索（「Terminal First Editor」sc30gsw）、site検索（open-vsx.org、marketplace.visualstudio.com）、GitHub 公開リポジトリ18件の一覧照合を行ったが、移転・改名先や対応リポジトリは見つからなかった。削除・非公開化・改名のいずれかは未確認であり、無いと断定しない。
+- 台帳化の要否: 情報源として登録済み（open-vsx-terminal-first-editor、vscode-marketplace-terminal-first-editor）。2026年2月以降の遡行で続報・新URLが出たら更新する（oq-002）。
+
 ## その他の置き場
 
-- GitLab、Hugging Face、npm、Grok Bot テンプレート共有等: プロフィール・直近投稿・リンク先と X 検索の範囲では本人のアカウントへのリンクは見つかっていない。未確認であり、無いとは断定しない（oq-002）。読めないものは検索機能と別経路で調査してから未確認とする（恒常規則の正本は `~/AGENTS.md` の同名項目）。
+- Open VSX / VS Code Marketplace は上記のとおり発見・登録済み。GitLab、Hugging Face、npm、Grok Bot テンプレート共有等: プロフィール・直近投稿・リンク先と X 検索の範囲では本人のアカウントへのリンクは見つかっていない。未確認であり、無いとは断定しない（oq-002）。読めないものは検索機能と別経路で調査してから未確認とする（恒常規則の正本は `~/AGENTS.md` の同名項目）。
 - 発見時の手順: X 遡行と Zenn 精読で言及・リンクを見つけたら、その場で `data/sources.json` へ登録し、この棚卸しへ反映する（手順の正は `docs/x-sweep-procedure.md` のリンク先の扱い）。

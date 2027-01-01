@@ -29,7 +29,37 @@ kaito（柿海斗）の AI エージェント開発に関する投稿・発言�
 
 ## 記録
 
-以下は土台構築（2027-01-01）の初期確認で確定した事実のみであり、2026年分の遡行と各チャンネルの精読はこれから行う。
+土台構築（2027-01-01）の初期確認と、2026年分の月単位遡行で確定した事実を記録する。2026年1月分は統合済み（本人投稿3件、純粋リポスト6件は台帳対象外）。各チャンネルの精読は深掘り工程で行う。
+
+### 2026-01-23: VSCode拡張「Terminal First Editor」を公開したと告知した
+
+- 要約: Claude Code 等の CLI を Cursor 等で使う際のターミナル配置を解決する VSCode 拡張「Terminal First Editor」を作ったと告知した。セッション管理とターミナルの右配置ができるという。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2014658235102593425、vscode-marketplace-terminal-first-editor
+- 出所の確かさ: 高（2027-01-01 の2026年1月分遡行で本人の投稿を個別ページ確認）
+- 内容の裏付け: なし（リンク先の VS Code Marketplace は2027-01-01確認時点で404であり、拡張の実在を現在の公開ページでは裏付けられない。検索と別経路の調査結果は docs/non-x-inventory.md）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/cu30rry_/status/2014658235102593425 、https://marketplace.visualstudio.com/items?itemName=sc30gsw.terminal-first-editor 。現在到達できない理由（削除・非公開化・改名等）は未確認であり、無いと断定しない（oq-002）。
+
+### 2026-01-27: 「Terminal First Editor」が verified されたと告知した
+
+- 要約: 自作の VS Code / Cursor 拡張「Terminal First Editor」が verified された喜びを述べ、利用をお願いした。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2016063008204857767、open-vsx-terminal-first-editor
+- 出所の確かさ: 高（2027-01-01 の2026年1月分遡行で本人の投稿を個別ページ確認）
+- 内容の裏付け: なし（リンク先の Open VSX は2027-01-01確認時点で Extension Not Found 表示、公式 API も404。verified の事実を現在の公開ページでは裏付けられない）
+- 主張の状態: 再確認された（2026-01-23 の公開告知に続く続報）
+- メモ: 参照先: https://x.com/cu30rry_/status/2016063008204857767 、https://open-vsx.org/extension/sc30gsw/terminal-first-editor 。現況調査は docs/non-x-inventory.md、主張監査 claim-006。
+
+### 2026-01-31: Clerk の MCP サーバーを歓迎し、ドキュメントのインデックス提供を求めた
+
+- 要約: Clerk の MCP サーバーを歓迎しつつ、Next.js のようにドキュメントのインデックス提供があれば更に良いと述べた（@timneutkens の2026-01-28投稿への引用）。
+- 原文引用: 引用なし（投稿の要旨のみ記録）
+- 情報源: x-2017417854371643730、clerk-mcp-changelog-2026-01-20
+- 出所の確かさ: 高（2027-01-01 の2026年1月分遡行で本人の投稿を個別ページ確認）
+- 内容の裏付け: あり（clerk-mcp-changelog-2026-01-20。Clerk の MCP サーバー自体の存在は公式 changelog で確認できる。ドキュメントのインデックス提供の要否は本人の見解）
+- 主張の状態: 新規
+- メモ: 参照先: https://x.com/cu30rry_/status/2017417854371643730 、https://clerk.com/changelog/2026-01-20-clerk-mcp-server 。エージェントが読めるドキュメント提供への関心として追う。
 
 ### 2026-10-02: Zenn で pstack の書籍を公開した
 
